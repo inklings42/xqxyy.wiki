@@ -26,35 +26,35 @@ We have *the reach* and the resources to take what you have done and *push it to
 
 【@青：“The reach”表示影响力，在这个语境下比“the impact”似乎更形象，想象大厂 Hooli 这只大章鱼触手伸得满世界都是。】
 
-5. 我准备给你三十万美元。
+### 5. 我准备给你三十万美元。
 
 I'm *prepared to* give you three hundred thousand dollars.
 
 【@青：在竞标环节，潜在投资人都在抢着开高价。这里把“I’m prepared to”换成“I will”可不可以？换了不影响表达，但是也有一个细微之处：如果说“I will”，后面最好加上“如果你同意”；如果说“I’m prepared to”，就不需要加“如果你同意”。】
 
-### 6. Huh? You just *went down*.
+### 6. 啊？你怎么价还越开越低了？
 
-啊？你怎么价还越开越低了？
+Huh? You just *went down*.
 
-### 7. No, you're still *valued at four million dollars*.
+### 7. 不，你（算法）的估值还是400万美元。
 
-不，你（算法）的估值还是400万美元。
+No, you're still *valued at four million dollars*.
 
 【@青：注意价位前的介词是 at。】
 
-### 8. And *not just that* , I will help you build this company.
+### 8. 不仅如此，我还会帮助你建立这家公司。
 
-不仅如此，我还会帮助你建立这家公司。
+And *not just that* , I will help you build this company.
 
-### 9. I will introduce you to the people you need to know and provide the *counsel* that you need.
+### 9. 我会把你介绍给你需要认识的人，并提供你需要的咨询。
 
-我会把你介绍给你需要认识的人，并提供你需要的咨询。
+I will introduce you to the people you need to know and provide the *counsel* that you need.
 
 【@青：“Counsel” 是 “advice” 的正式表达。】
 
-### 10. You *have until tomorrow* to decide.
+### 10. （接不接受我的投资，）你最晚明天决定。
 
-（接不接受我的投资，）你最晚明天决定。
+You *have until tomorrow* to decide.
 
 【@青：“Until tomorrow”是指今晚 12 点之前，还是明晚 12 点之前呢？这是一个模棱两可的情况，所以如果你想更精确地表达自己设立的截止日期，[Grammar Girl](https://www.quickanddirtytips.com/education/grammar/does-until-include-the-date)给出的建议是，如果你的意思是明晚 12 点之前，那就改说“no later than tomorrow”。】
 
