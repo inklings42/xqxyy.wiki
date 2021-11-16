@@ -1,5 +1,3 @@
-## Silicon Valley S01E01 Part 1
-
 1. 那些家伙制造了****一个平庸的软件****，（当时想着）也许有一天会有价值，结果现在他们住在这（么好的一）个地方。  
    Those guys build a **mediocre** piece of software, that might be worth something someday, and now they live here.  
    【@青：电视剧第一集开场，主角哥儿几个去参加一个别人的庆功派对，又嫉妒又不屑。“Mediocre”这个形容词源自拉丁语，medi 是半，ocre 是山，合起来是半山腰，意思就是不顶尖、不咋地。请注意“mediocre”这个词结尾的发音，是`/kər/`，而不是`/krə/`。】  
