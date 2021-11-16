@@ -35,26 +35,26 @@
 
 10. （接不接受我的投资，）你最晚明天决定。  
    You **have until tomorrow** to decide.  
-   > **@青：** “Until tomorrow”是指今晚 12 点之前，还是明晚 12 点之前呢？这是一个模棱两可的情况，所以如果你想更精确地表达自己设立的截止日期，[Grammar Girl](https://www.quickanddirtytips.com/education/grammar/does-until-include-the-date)给出的建议是，如果你的意思是明晚 12 点之前，那就改说“no later than tomorrow”。
+    > **@青：** “Until tomorrow”是指今晚 12 点之前，还是明晚 12 点之前呢？这是一个模棱两可的情况，所以如果你想更精确地表达自己设立的截止日期，[Grammar Girl](https://www.quickanddirtytips.com/education/grammar/does-until-include-the-date)给出的建议是，如果你的意思是明晚 12 点之前，那就改说“no later than tomorrow”。
 
 11. 我不是故意对你发火的。等我一会儿再谈。不会太久。  
    I didn't mean to **snap at** you. I'll talk **in a bit**. Won't be long.  
-   > **@青：** “Snap at”这个动词短语，意思是“对某人厉声说话”。Richard 被两个潜在投资人竞标说出来的“钱景”吓尿了，想要突然中断对话去厕所吐一下，又不想被人误解是故意在闹脾气。
+    > **@青：** “Snap at”这个动词短语，意思是“对某人厉声说话”。Richard 被两个潜在投资人竞标说出来的“钱景”吓尿了，想要突然中断对话去厕所吐一下，又不想被人误解是故意在闹脾气。
 
 12. Richard，你这个用户界面过时难用，但是藏在内核的压缩算法，让我们公司的工程师团队都惊呆了。  
    Richard, **buried** in that **clunky** UI of yours is a compression algorithm that **blew** our engineering team **away**.  
-   > **@青：** “Bury”是埋起来的意思，形象地表现出投资人从 Richard 的网站里面披沙拣金的慧眼。  
-   > **@青：** “Blow sb. away”，字面意思是一阵风把某人吹走了。想象一个卡通的画面，一个软件惊世骇俗自带气场，把同行都吹走了，这就是延伸意思，让人都惊呆了。
+    > **@青：** “Bury”是埋起来的意思，形象地表现出投资人从 Richard 的网站里面披沙拣金的慧眼。  
+    > **@青：** “Blow sb. away”，字面意思是一阵风把某人吹走了。想象一个卡通的画面，一个软件惊世骇俗自带气场，把同行都吹走了，这就是延伸意思，让人都惊呆了。
 
 13. 你意识到没有，这么好的压缩方式，会对世界产生什么影响？  
    Do you even realize the impact that **a compression this good** could have on the world?  
-   > **@青：** 简单又意思明了的倒装。
+    > **@青：** 简单又意思明了的倒装。
 
 14. 这是颠覆性的。这等好机会来的时候，你不想亲自掌舵吗？你真的想把一切都卖给 Hooli 然后一走了之吗？  
    **This is game-changing**. Don't you want ::to be in the driver's seat:: when that happens? You really want to just **turn it all over to Hooli and walk away**?
-   > **@青：** “Game-changing”意思就是，大家都在玩游戏，你弄出了一个玩法，把整个游戏局面，乃至游戏规则都颠覆了。  
-   > **@青：** “To be in the driver's seat”意思是，坐在驾驶员的位置上，自己做主，而不是眼睁睁看着别人掌握方向盘。  
+    > **@青：** “Game-changing”意思就是，大家都在玩游戏，你弄出了一个玩法，把整个游戏局面，乃至游戏规则都颠覆了。  
+    > **@青：** “To be in the driver's seat”意思是，坐在驾驶员的位置上，自己做主，而不是眼睁睁看着别人掌握方向盘。  
 
 15. 你说“我们”。（“我们”）具体指的是（你和）谁？  
    You said we. Who's that *in reference to* exactly?   
-   > **@青：** Richard 决定带着自己的小伙伴一起创业，小伙伴难以置信。“That”代指的就是“we”。更简单的说法可以是，“我们”是什么意思？（What exactly do you mean by “we”?）
+    > **@青：** Richard 决定带着自己的小伙伴一起创业，小伙伴难以置信。“That”代指的就是“we”。更简单的说法可以是，“我们”是什么意思？（What exactly do you mean by “we”?）
