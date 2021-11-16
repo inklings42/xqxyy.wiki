@@ -1,18 +1,18 @@
 1. Gavin 对你的 Pied Piper 应用非常感兴趣，我们想请你来我们公司坐坐，和我们聊聊。你现在有空吗？  
-   Gavin is very excited about your Pied Piper application and we were wondering if you could *come in for a sit-down with us** . Are you **available** now?  
+   Gavin is very excited about your Pied Piper application and we were wondering if you could **come in for a sit-down with us**. Are you **available** now?  
    > **@青：** “a sit-down”是比“meeting”更随意的表达。“Available”是常用的表示“有空”的词语。在日常社交当中，还表示单身可撩的意思。比如你看上一个姑娘，找你和她共同的朋友打听：“她现在什么状况？（单身/有对象/已婚？）我能约她出来吗？”（What’s her situation? Available?）
 
 2. — 嗯，就像 Gavin 常说的，“只有改变才能推动改变”。  
    — 是的，我已经看到了，这句话你们（办公室）写得到处都是呢。  
    — Well, it's like Gavin always says, "it takes change to make change."   
-   — Yeah, I think I've seen that *written around* .
+   — Yeah, I think I've seen that **written around**.
 
 3. 这么说吧，我喜欢你做的东西。你给他讲讲，Jared。  
    So **here’s the thing** . I love what you did. **Fill him in** , Jared.  
    > **@青：** “The thing”指的就是“我接下来要给你说的这一番话”。“Fill him in”，字面意思是我们有个盒子，把他也装进来吧；延伸意思是，咱俩已经聊了好久了，他还不知道我们聊的内容，你给他讲讲来龙去脉，让他也能参与到我们的对话中来。所以平时如果你中途插入别人之间的对话，你也可以说“Could you fill me in?”试试。
 
 4. 我们有足够的影响力和资源，能将你所做的事情推向全球。  
-   We have **the reach** and the resources to take what you have done and *push it to the global level*.  
+   We have **the reach** and the resources to take what you have done and **push it to the global level**.  
    > **@青：** “The reach”表示影响力，在这个语境下比“the impact”似乎更形象，想象大厂 Hooli 这只大章鱼触手伸得满世界都是。
 
 5. 我准备给你三十万美元。  
@@ -27,7 +27,7 @@
    > **@青：** 注意价位前的介词是 at。
 
 8. 不仅如此，我还会帮助你建立这家公司。  
-   And **not just that** , I will help you build this company.
+   And **not just that**, I will help you build this company.
 
 9. 我会把你介绍给你需要认识的人，并提供你需要的咨询。  
    I will introduce you to the people you need to know and provide the **counsel** that you need.  
