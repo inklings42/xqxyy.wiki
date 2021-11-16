@@ -41,25 +41,25 @@
 
 10. Richard，你得**接地气**啊。  
    Richard, you need to **get in touch with humanity**.  
-   > **@青：** 字面意思是接触人类。
+    > **@青：** 字面意思是接触人类。
 
 11. 我是说，乔布斯是个**装腔作势的人**。甚至代码都不是他写的。他确实知道如何**包装**这些想法，但正是沃兹尼亚克才……  
    I mean, Jobs was a **poser** . He didn't even write code. He knew how to **package** the ideas, but it was Wozniak that...  
-   > **@青：** “Poser”动词形式是 pose，比如自拍的时候摆姿势（pose for a selfie）。如果翻译得脏点儿，poser 大概就是“装逼犯”？  
-   > **@青：** “Package”这里作为动词。它作为名词更常见，就是指包装、包裹，比如，你希望快递公司把你的东西送到家门口（Please have the package delivered to my door.）。  
-   > **@青：** 关于 package 延伸一下。有时候店家会把几样东西组合打包销售，然后给一个“套餐价”（package price）；而你的工资，加期权，加各种福利，总共加起来，也就是你公司给你的整个 package。甚至如果你找到了一个完美的对象，她所有的一切都是你梦寐以求的，就可以说我女朋友要啥有啥（My new girlfriend is the whole package.）。  
+    > **@青：** “Poser”动词形式是 pose，比如自拍的时候摆姿势（pose for a selfie）。如果翻译得脏点儿，poser 大概就是“装逼犯”？  
+    > **@青：** “Package”这里作为动词。它作为名词更常见，就是指包装、包裹，比如，你希望快递公司把你的东西送到家门口（Please have the package delivered to my door.）。  
+    > **@青：** 关于 package 延伸一下。有时候店家会把几样东西组合打包销售，然后给一个“套餐价”（package price）；而你的工资，加期权，加各种福利，总共加起来，也就是你公司给你的整个 package。甚至如果你找到了一个完美的对象，她所有的一切都是你梦寐以求的，就可以说我女朋友要啥有啥（My new girlfriend is the whole package.）。  
 
 12. Hooli 是什么？问得好。Hooli 不仅仅是随随便便的又一家高科技公司。  
    What is Hooli? Excellent question. Hooli **isn't just another** high tech company.  
-   > **@青：** 意思就是，高科技公司层出不穷，大家见得多了，都腻了，但是我们公司跟他们可不一样，我们牛哇。
+    > **@青：** 意思就是，高科技公司层出不穷，大家见得多了，都腻了，但是我们公司跟他们可不一样，我们牛哇。
 
 13. Hooli 的目标是创新技术，带来一些不一样的东西，改变我们目前所知的世界。  
    Hooli **is about** innovaative technology that makes a difference, **transforming the world as we know it**.  
-   > **@青：** 你们公司是干嘛的呢，追求的是什么呢？（What is your company about?）不仅是改变世界，还要把它变成咱们现在想都想不到的样子。
+    > **@青：** 你们公司是干嘛的呢，追求的是什么呢？（What is your company about?）不仅是改变世界，还要把它变成咱们现在想都想不到的样子。
 
 14. 我可不想一辈子给 Hoolie 公司卖命。  
    Uh, I just, I don't want to end up being **a Hooli lifer** . You know, working here forever.
 
 15. 是啊，为世界上最具创新性的公司工作，有行业顶级的高薪，还有成熟期权。我完全明白你为什么不想那样。  
    Yeah, working for the most innovative company in the world, with **top pay** and **vested stock options** . I can totally see why you wouldn't want that.  
-   > **@青：** 还没上市的公司给员工公司的一些期权（stock options），等公司上市了，就可以以相对优惠的价格购买公司的股票。不过，公司为了留住这些员工，会设置一个等待期，比如三年之后，你才能“行权”把期权换成股票。而已经可以行权，却还没有行权的期权，就叫成熟期权（vested stock options）。“Vested”这个词，我们最常说的是“既得利益者”（someone with a vested interest in sth.），也就是在某件事里已经得了便宜的人。
+    > **@青：** 还没上市的公司给员工公司的一些期权（stock options），等公司上市了，就可以以相对优惠的价格购买公司的股票。不过，公司为了留住这些员工，会设置一个等待期，比如三年之后，你才能“行权”把期权换成股票。而已经可以行权，却还没有行权的期权，就叫成熟期权（vested stock options）。“Vested”这个词，我们最常说的是“既得利益者”（someone with a vested interest in sth.），也就是在某件事里已经得了便宜的人。
