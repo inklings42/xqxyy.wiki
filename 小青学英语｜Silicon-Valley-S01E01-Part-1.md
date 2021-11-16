@@ -2,7 +2,7 @@ Welcome to the xqxyy wiki!
 
 ## Silicon Valley S01E01 Part 1
 
-### 1. 那些家伙制造了*一个平庸的软件*，（当时想着）也许有一天会有价值，结果现在他们住在这（么好的一）个地方。
+### 1. 那些家伙制造了**一个平庸的软件**，（当时想着）也许有一天会有价值，结果现在他们住在这（么好的一）个地方。
 
 Those guys build a *mediocre* piece of software, that might be worth something someday, and now they live here.
 
