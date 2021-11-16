@@ -56,5 +56,5 @@
     > **@青：** “To be in the driver's seat”意思是，坐在驾驶员的位置上，自己做主，而不是眼睁睁看着别人掌握方向盘。  
 
 15. 你说“我们”。（“我们”）具体指的是（你和）谁？  
-   You said we. Who's that *in reference to* exactly?   
+   You said we. Who's that **in reference to** exactly?   
     > **@青：** Richard 决定带着自己的小伙伴一起创业，小伙伴难以置信。“That”代指的就是“we”。更简单的说法可以是，“我们”是什么意思？（What exactly do you mean by “we”?）
