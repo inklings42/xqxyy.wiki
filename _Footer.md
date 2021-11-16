@@ -21,3 +21,5 @@ TBC with love.
 # 上班用得着的英语
 
 [小青学英语｜上班用得着的英语 Part 1](https://github.com/inklings42/xqxyy/wiki/%E5%B0%8F%E9%9D%92%E5%AD%A6%E8%8B%B1%E8%AF%AD%EF%BD%9C%E4%B8%8A%E7%8F%AD%E7%94%A8%E5%BE%97%E7%9D%80%E7%9A%84%E8%8B%B1%E8%AF%AD-Part-1)
+
+[小青学英语｜上班用得着的英语 Part 2](https://github.com/inklings42/xqxyy/wiki/%E5%B0%8F%E9%9D%92%E5%AD%A6%E8%8B%B1%E8%AF%AD%EF%BD%9C%E4%B8%8A%E7%8F%AD%E7%94%A8%E5%BE%97%E7%9D%80%E7%9A%84%E8%8B%B1%E8%AF%AD-Part-2)
