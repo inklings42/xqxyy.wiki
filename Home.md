@@ -6,7 +6,7 @@
 
 * 我试着用 GitBook 编辑了[「看《硅谷》学英语」和「上班用得着的英语」](https://inklings.gitbook.io/xiao-qing-xue-ying-yu/)栏目，效果不错～满意！
 
-### 如果你有意见或者建议，可以给我发消息：
+### 如果你有意见或者建议，可以给我发消息.
 
 * 我在[长毛象](https://mastodon.social/web/@inklingsdaily)
 
