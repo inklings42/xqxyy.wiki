@@ -40,7 +40,7 @@
    What is this file size? Wow, that doesn’t sound at all *downgraded*.    
 
 11. 看看它的韦斯曼评分。    
-   Look at that *Weissman score* .    
+   Look at that *Weissman score* .   
    > **@青：** 这个“评分”，是本剧的编剧为了让剧情显得更逼真，找了斯坦福大学的一位叫 Weissman 的电气工程学教授做顾问，写出来的一个评分机制，用来评测数据压缩算法的效率，分越低表示水平越高。电视剧播出后，当年[韦斯曼评分就真的被学术界采纳了](https://www.theverge.com/2014/7/29/5949465/researchers-will-use-hbo-silicon-valley-weissman-score-for-real)，四年之后，就真的[有工程师弄出了剧情虚构的 Pied Piper 压缩算法](https://www.fastcompany.com/3050180/these-engineers-just-built-their-own-pied-piper-compression-algorithm)。
 
 12. 哇，他到底是怎么做到的？压缩是完全无损的。    
