@@ -54,7 +54,7 @@
     > **@青：** 意思就是，高科技公司层出不穷，大家见得多了，都腻了，但是我们公司跟他们可不一样，我们牛哇。
 
 13. Hooli 的目标是创新技术，带来一些不一样的东西，改变我们目前所知的世界。  
-   Hooli **is about** innovaative technology that makes a difference, **transforming the world as we know it**.  
+   Hooli **is about** innovative technology that makes a difference, **transforming the world as we know it**.  
     > **@青：** 你们公司是干嘛的呢，追求的是什么呢？（What is your company about?）不仅是改变世界，还要把它变成咱们现在想都想不到的样子。
 
 14. 我可不想一辈子给 Hoolie 公司卖命。  
