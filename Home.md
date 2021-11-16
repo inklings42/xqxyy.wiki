@@ -2,7 +2,7 @@
 
 * 如果你需要使用查词插件进行屏幕取词，请继续浏览 Wiki 页面。
 
-* 如果你喜欢看有插图、渲染好的版本，可以在[code 板块](https://github.com/inklings42/xqxyy)预览，也可以下载 PDF。
+* 如果你喜欢看有插图、渲染好的版本，可以在 [code 板块](https://github.com/inklings42/xqxyy)预览，也可以下载 PDF。
 
 * 我试着用 GitBook 编辑了[「看《硅谷》学英语」](https://inklings.gitbook.io/xiao-qing-xue-ying-yu/)栏目，效果不错～满意！
 
