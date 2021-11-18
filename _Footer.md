@@ -1,25 +1,18 @@
-# 上班用得着的英语
+## 如果你喜欢「小青学英语」，想要把它变得更好，谢谢你！你可以选择以下方式：
 
-[小青学英语｜开会用得着的英语](https://github.com/inklings42/xqxyy/wiki/%E5%B0%8F%E9%9D%92%E5%AD%A6%E8%8B%B1%E8%AF%AD%EF%BD%9C%E5%BC%80%E4%BC%9A%E7%94%A8%E5%BE%97%E7%9D%80%E7%9A%84%E8%8B%B1%E8%AF%AD)
+* [ ] 在已有内容中找到一个疏漏之处，并告诉小青。🌟   
+   * [ ] 针对错误提出你的修改意见、解释和依据。🌟🌟   
 
-[小青学英语｜上班用得着的英语 Part 1](https://github.com/inklings42/xqxyy/wiki/%E5%B0%8F%E9%9D%92%E5%AD%A6%E8%8B%B1%E8%AF%AD%EF%BD%9C%E4%B8%8A%E7%8F%AD%E7%94%A8%E5%BE%97%E7%9D%80%E7%9A%84%E8%8B%B1%E8%AF%AD-Part-1)
+* [ ] 补充小青笔记中未提到的有益知识。🌟  
+   * [ ] 提出你日常工作或生活中需要用到英语的场景，以及想表达的意思。🌟🌟    
 
-[小青学英语｜上班用得着的英语 Part 2](https://github.com/inklings42/xqxyy/wiki/%E5%B0%8F%E9%9D%92%E5%AD%A6%E8%8B%B1%E8%AF%AD%EF%BD%9C%E4%B8%8A%E7%8F%AD%E7%94%A8%E5%BE%97%E7%9D%80%E7%9A%84%E8%8B%B1%E8%AF%AD-Part-2)
+* [ ] 在「小青不懂，来帮帮她」文档中领取一个疑问，帮助小青解答。🌟🌟  
+   * 比如用小学生能懂的语言，帮小青解释《硅谷》中出现的技术术语。
+   * 再比如，帮小青解决使用 GitHub 和 GitBook 等工具的过程中遇到的技术难题。
 
-[小青学英语｜上班用得着的英语 Part 3](https://github.com/inklings42/xqxyy/wiki/%E5%B0%8F%E9%9D%92%E5%AD%A6%E8%8B%B1%E8%AF%AD%EF%BD%9C%E4%B8%8A%E7%8F%AD%E7%94%A8%E5%BE%97%E7%9D%80%E7%9A%84%E8%8B%B1%E8%AF%AD-Part-3)
+* [ ] 通过任意途径，鼓励小青加油加油。🌟🌟  
+   * [ ] 在 GitHub 给本项目一颗小星星。🌟🌟🌟  
+   * [ ] 在小青的微信公众号打赏，请作者吃桔子。🌟🌟🌟  
 
-# 看《硅谷》学英语
-
-## Season 1
-
-### S01E01
-
-[小青学英语｜Silicon Valley S01E01 Part 1](https://github.com/inklings42/xqxyy/wiki/%E5%B0%8F%E9%9D%92%E5%AD%A6%E8%8B%B1%E8%AF%AD%EF%BD%9CSilicon-Valley-S01E01-Part-1)
-
-[小青学英语｜Silicon Valley S01E01 Part 2](https://github.com/inklings42/xqxyy/wiki/%E5%B0%8F%E9%9D%92%E5%AD%A6%E8%8B%B1%E8%AF%AD%EF%BD%9CSilicon-Valley-S01E01-Part-2)
-
-[小青学英语｜Silicon Valley S01E01 Part 3](https://github.com/inklings42/xqxyy/wiki/%E5%B0%8F%E9%9D%92%E5%AD%A6%E8%8B%B1%E8%AF%AD%EF%BD%9CSilicon-Valley-S01E01-Part-3)
-
-### S01E02
-
-TBC with love.
+* [ ] 转发[「小青学英语」](https://inklings.gitbook.io/xiao-qing-xue-ying-yu/)给更多需要的人。🌟  
+   * [ ] 转发时，附上赞美小青和祝福对方的话。🌟🌟  
