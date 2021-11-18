@@ -1,25 +1,26 @@
-### 你好哇，我是小青。欢迎你和我一起学英语～
+### 小青学英语
 
-* 如果你需要使用查词插件进行屏幕取词，请继续浏览 Wiki 页面。
+## 1. 你好哇，我是小青。欢迎你和我一起学英语～
 
-* 如果你喜欢看有插图、渲染好的版本，可以在 [code 板块](https://github.com/inklings42/xqxyy)预览，也可以下载 PDF。
+    * 点开文档名即可在线阅读，浏览所有 PDF 文件请[移步 Code 页面](https://github.com/inklings42/xqxyy)。    
+    * 本栏目在[Gitbook｜小青学英语](https://inklings.gitbook.io/xiao-qing-xue-ying-yu/)同步更新，是一个干净漂亮的小网页，可以收藏到浏览器书签栏。      
+    * 请勿商用，转载请标明作者、出处，并附上网址链接。谢谢！
 
-* 我试着用 GitBook 编辑了[「看《硅谷》学英语」和「上班用得着的英语」](https://inklings.gitbook.io/xiao-qing-xue-ying-yu/)栏目，效果不错～满意！
+## 2. 如果你有意见或者建议，可以给我发消息。
 
-### 如果你有意见或者建议，可以给我发消息。
+    * 我在[长毛象](https://mastodon.social/web/@inklingsdaily)  
+    * 也可以给我写邮件 inklingsdaily@gmail.com  
+    * 可以在本站内提 issue  
+    * 我还有一个微信公众号：“山海青”  
+       * 主要分享我的游记和[生活趣事小妙招](https://mp.weixin.qq.com/s/igNq0bP5F13kcHS93W0zVw)，有时也会发布“小青学英语”栏目的[通知](https://mp.weixin.qq.com/s/gvspDoxafBdaDMKrV_TsVA)。
 
-* 我在[长毛象](https://mastodon.social/web/@inklingsdaily)
+## 3. 我有一只猫，它叫咪咪。咪咪有一只比它还大的大象玩偶，叫老象。这两个“人”会经常在我英语笔记的例句中，客串各种角色。
+## 4. 致谢：  
 
-* 可以给我写邮件 inklingsdaily@gmail.com
+   * crimx、Startrekzky、Venxine 为本栏目提供技术顾问  
+   * Roy L. 为本栏目提供英语和商业知识方面的顾问  
+   * 柒小斤、推推、Startrekzky、ligoudan 提供内容修改意见和建议  
+   * Venxine 在微信公众号为本栏目打赏  
 
-* 也可以站内提 issue
-
-* 我还有一个微信公众号/博客：山海青
-
-### 我有一只猫，它叫咪咪。
-
-* 咪咪有一只比它还大的大象玩偶，叫老象。这两个“人”会经常在我英语笔记的例句中，客串各种角色。
-
-### 本栏目不定期更新，夸得越多，更新越勤～祝你幸福！
-
-* 请勿商用，转载请标明作者、出处，并附上网址链接。谢谢！
+## 5. 本栏目不定期更新，夸得越多，更新越勤～
+## 6. 祝你幸福！
