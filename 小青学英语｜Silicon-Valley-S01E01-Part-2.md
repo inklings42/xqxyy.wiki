@@ -60,3 +60,5 @@
     > **@青：** 潜在投资人觉得 Richard 给自己的压缩算法设计的使用场景太局限了，他们觉得这个算法前途无量。注意这里的 appilications 意思就是广义的“用处”，而不是手机软件上的“应用程序”（apps）。    
     > **@青：** 顺便说，app 这个词，英语规范是读什么，怎么写？首先，不要全大写写成“APP”，也不要读成“A-P-P”，除非你的意思是“Annual Progress Report”（年度进展报告），“Atomic Power Plant”（原子能发电厂）之类。我们一般说的应用程序 app，是英文单词 application 的简写，应该叫念作`/æp/`，就像你念 apple 这个词的前半部分。App 这个词如果出现在句首或者文章标题中，就大写 A；如果 app 这个词出现在正文、非句首，就小写 a；在特定词组中，比如 App Store，也要大写 A。    
     > **@青：** 以上说的是规范英语，如果是面向中国大众宣传你的产品，你就说“下载手机 APP，开开心心打游戏”，或许反而更能让更多人听懂。
+
+<a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/80x15.png" /></a><br />本作品采用<a rel="license" href="http://creativecommons.org/licenses/by/4.0/">知识共享署名 4.0 国际许可协议</a>进行许可。
