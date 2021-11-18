@@ -57,9 +57,6 @@
        > **@青：** 我脑海中的 salad bar 只不过是火锅店里水果畅吃的规模，谷歌图片搜了一下，发现沙拉的花样真多啊…….  
     ![065A2E65-F5EC-4708-B1CE-EF02E55B1D43](https://cdn.jsdelivr.net/gh/inklings42/lettino@main/img/202111162033620.png)
        
-
-本栏目不定期更新，夸得越多，更得越勤～
-
 ❤️ 谢谢陪伴
 
 <a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/80x15.png" /></a><br />本作品采用<a rel="license" href="http://creativecommons.org/licenses/by/4.0/">知识共享署名 4.0 国际许可协议</a>进行许可。
