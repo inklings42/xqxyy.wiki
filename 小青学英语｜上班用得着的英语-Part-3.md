@@ -49,6 +49,6 @@
     > **@青：** 想象一个人把脚翘到桌子上，好好休息休息，就叫 kick back and relax。  
     ![92D8D926-E7FB-4536-B67C-99B67AEBB5A1](https://cdn.jsdelivr.net/gh/inklings42/lettino@main/img/202111162103965.png)
 
-本栏目不定期更新，夸得越多，更得越勤～
-
 ❤️ 谢谢陪伴
+
+<a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/80x15.png" /></a><br />本作品采用<a rel="license" href="http://creativecommons.org/licenses/by/4.0/">知识共享署名 4.0 国际许可协议</a>进行许可。
