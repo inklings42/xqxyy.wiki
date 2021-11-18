@@ -58,3 +58,5 @@
 15. 你说“我们”。（“我们”）具体指的是（你和）谁？  
    You said we. Who's that **in reference to** exactly?   
     > **@青：** Richard 决定带着自己的小伙伴一起创业，小伙伴难以置信。“That”代指的就是“we”。更简单的说法可以是，“我们”是什么意思？（What exactly do you mean by “we”?）
+
+<a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/80x15.png" /></a><br />本作品采用<a rel="license" href="http://creativecommons.org/licenses/by/4.0/">知识共享署名 4.0 国际许可协议</a>进行许可。
