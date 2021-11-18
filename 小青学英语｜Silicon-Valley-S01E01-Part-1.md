@@ -63,3 +63,5 @@
 15. 是啊，为世界上最具创新性的公司工作，有行业顶级的高薪，还有成熟期权。我完全明白你为什么不想那样。  
    Yeah, working for the most innovative company in the world, with **top pay** and **vested stock options** . I can totally see why you wouldn't want that.  
     > **@青：** 还没上市的公司给员工公司的一些期权（stock options），等公司上市了，就可以以相对优惠的价格购买公司的股票。不过，公司为了留住这些员工，会设置一个等待期，比如三年之后，你才能“行权”把期权换成股票。而已经可以行权，却还没有行权的期权，就叫成熟期权（vested stock options）。“Vested”这个词，我们最常说的是“既得利益者”（someone with a vested interest in sth.），也就是在某件事里已经得了便宜的人。
+
+本作品采用[知识共享署名 4.0 国际许可协议](https://creativecommons.org/licenses/by/4.0/deed.zh)进行许可。
